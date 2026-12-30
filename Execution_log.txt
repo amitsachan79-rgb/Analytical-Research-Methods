@@ -1,0 +1,408 @@
+3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ] 2.3.5 1.17.0 1.14.0 2.2.3 3.10.8
+
+Chapter 1 | 1.8 A Python preview: from an assumption to a visible prediction | paragraph index 264
+PASS
+
+Chapter 2 | 2.9 Python laboratory: audit the model structure | paragraph index 524
+Structure audit passed.
+Demand depends on: p, x, a, b, g
+Served participation depends on: D, K
+PASS
+
+Chapter 3 | 3.11 Python laboratory: visualize and stress-test functional forms | paragraph index 793
+PASS
+
+Chapter 3 | 3.11 Python laboratory: visualize and stress-test functional forms | paragraph index 796
+PASS
+
+Chapter 4 | 4.2 Ordinary derivatives: marginal effects in one decision | paragraph index 893
+20 - 2*x
+-2
+k*x
+k
+PASS
+
+Chapter 4 | 4.3 Partial derivatives and cross-effects | paragraph index 920
+a + b*c - 2*b*p + g*x
+g*(-c + p) - k*x
+g
+PASS
+
+Chapter 4 | 4.4 First-order conditions identify stationary candidates | paragraph index 949
+z**2 [0] 2
+z**3 [0] 0
+-z**4 [0] 0
+PASS
+
+Chapter 4 | 4.6 The Hessian: checking curvature in all directions | paragraph index 979
+Matrix([[-2, 4], [4, -2]])
+-12
+{2: 1, -6: 1}
+PASS
+
+Chapter 4 | 4.11 Python laboratory: derive, solve and independently check | paragraph index 1045
+Gradient: Matrix([[a - b*p - b*(-c + p) + g*x], [g*(-c + p) - k*x]])
+Hessian: Matrix([[-2*b, g], [g, -k]])
+Determinant: 2*b*k - g**2
+p, x, demand, performance: 35.8064516129032 7.74193548387097 51.6129032258064 932.258064516129
+Quality expenditure: 299.687825182102
+Eigenvalues: {-7 - 3*sqrt(2): 1, -7 + 3*sqrt(2): 1}
+Illustrative interior benchmark checks passed.
+PASS
+
+Chapter 4 | 4.11 Python laboratory: derive, solve and independently check | paragraph index 1101
+g**2/(2*b) < k
+PASS
+
+Chapter 4 | 4.11 Python laboratory: derive, solve and independently check | paragraph index 1107
+PASS
+
+Chapter 5 | 5.3 Equality constraints and the Lagrangian | paragraph index 1247
+{nu: 10 - R, u: R/2 + 1, v: R/2 - 1}
+{nu: 4, u: 4, v: 2}
+PASS
+
+Chapter 5 | 5.12 Python laboratory: solve and audit all four regimes | paragraph index 1407
+Slack resources
+q 51.612903
+x 7.741935
+p 35.806452
+value 932.258065
+lambda 0.0
+mu 0.0
+Slacks: [50.31217482  8.38709677 51.61290323  7.74193548 51.61290323]
+Stationarity: [-1.56319402e-13 -2.70006240e-13]
+Complementarity: [0. 0.]
+Budget only
+q 49.486833
+x 6.324555
+p 34.743416
+value 924.473319
+lambda 0.173683
+mu 0.0
+Slacks: [-8.52651283e-14  1.05131670e+01  4.94868330e+01  6.32455532e+00
+  4.94868330e+01]
+Stationarity: [-7.67601449e-09  0.00000000e+00]
+Complementarity: [-1.48091287e-14  0.00000000e+00]
+Capacity only
+q 40.0
+x 6.0
+p 39.0
+value 880.0
+lambda 0.0
+mu 9.0
+Slacks: [1.70000000e+02 7.31859018e-13 4.00000000e+01 6.00000000e+00
+ 5.80000000e+01]
+Stationarity: [0.00000000e+00 7.10542736e-15]
+Complementarity: [0.00000000e+00 6.58673116e-12]
+Both resources
+q 40.0
+x 5.477226
+p 38.215838
+value 878.633535
+lambda 0.095445
+mu 8.215838
+Slacks: [-4.14885903e-09  0.00000000e+00  4.00000000e+01  5.47722558e+00
+  5.64316767e+01]
+Stationarity: [0. 0.]
+Complementarity: [-3.95988328e-10  0.00000000e+00]
+PASS
+
+Chapter 5 | 5.12 Python laboratory: solve and audit all four regimes | paragraph index 1478
+Closed-form and numerical solutions agree.
+PASS
+
+Chapter 5 | 5.12 Python laboratory: solve and audit all four regimes | paragraph index 1491
+Budget multiplier: 0.17368329823256626
+Reoptimized derivative: 0.17368329832834206
+PASS
+
+Chapter 5 | 5.13 Symbolic verification and model extensions | paragraph index 1505
+Hessian and shadow-price identities verified.
+PASS
+
+Chapter 6 | 6.12 Python laboratory: symbolic verification | paragraph index 1695
+Nash [37.8947 31.5789] [55.7895 48.9474] [1456.2327  858.338 ] 2314.5706
+Coordinated [47.5 41. ] [46. 35.] [1625.  915.] 2540.0
+Deviation check 1 passed
+Deviation check 2 passed
+Invalid reaction restriction detected for d=5.
+PASS
+
+Chapter 7 | 7.14 Python laboratory: exact two-stage verification | paragraph index 1976
+A/2 - c/2 A/4 - c/4 A/4 + 3*c/4
+PASS
+
+Chapter 7 | 7.15 Python template for a three-stage model | paragraph index 1980
+s,p,x,q: 7.2072 40.4563 9.1369 60.9125
+profit, quality spending: 1337.7551 417.4128
+policy net benefit: 3189.7704
+Stage-specific checks passed.
+K=50 requires a new constrained provider reaction.
+PASS
+
+Chapter 7 | 7.16 Numerical nested optimization when closed forms fail | paragraph index 2029
+Nested quantities: 40.0 20.0
+Leader and follower profits: 800.0 400.0
+PASS
+
+Chapter 8 | 8.10 Social concern, altruism, and CSR-style objectives | paragraph index 2264
+0.0 51.6129 7.7419 35.8065 932.2581 932.2581 299.6878
+2.0 54.1935 8.129 35.0968 929.6774 1038.0645 330.4058
+omega=10: constrained reoptimization required.
+PASS
+
+Chapter 8 | 8.11 Introductory principal-agent logic | paragraph index 2295
+effort,wage,principal payoff: 4 28 20
+PASS
+
+Chapter 8 | 8.13 Python laboratory: symbolic bargaining verification | paragraph index 2338
+allocation to actor 1: T*phi - d1*phi + d1 - d2*phi
+second derivative: -(T**2*phi - 2*T*d2*phi - 2*T*phi*z - d1**2*phi + d1**2 + 2*d1*phi*z - 2*d1*z + d2**2*phi + 2*d2*phi*z + z**2)/((-d1 + z)**2*(-T + d2 + z)**2)
+62.0
+PASS
+
+Chapter 8 | 8.14 Python comparison of fairness-sensitive decisions | paragraph index 2376
+0.0 6.0 6.0 6.0
+0.5 6.0 5.5 5.5
+1.0 6.0 5.25 5.25
+2.0 6.0 5.0 5.0
+4.0 6.0 5.0 5.0
+Inactive and active cases verified on the grid.
+PASS
+
+Chapter 8 | 8.15 Python comparison under risk aversion | paragraph index 2391
+expected values: 100.0 100.0
+0.005 -0.6095658410648328 -0.6067202104159175
+0.02 -0.14630723564203396 -0.13601252373780848
+0.05 -0.010397195532700269 -0.006949606801151009
+PASS
+
+Chapter 9 | 9.16 Python laboratory 1: discrete expectations and decision comparison | paragraph index 2798
+Expected demand: 1010.0
+Expected profits: [700. 900. 670.]
+Best option index: 1
+PASS
+
+Chapter 9 | 9.17 Python laboratory 2: numerical integration for expected profit | paragraph index 2819
+800 38333.69
+1000 42021.16
+1200 38333.69
+PASS
+
+Chapter 9 | 9.18 Python laboratory 3: critical fractile and Monte Carlo verification | paragraph index 2840
+Critical fractile: 0.5
+Analytical q*: 1000.0
+Simulation-grid q*: 1000.0
+PASS
+
+Chapter 9 | 9.19 Python laboratory 4: expected utility and certainty equivalent | paragraph index 2868
+Expected profit: [700. 900. 670.]
+Certainty equivalent: [700.   795.65 279.62]
+Risk premium: [  0.   104.35 390.38]
+PASS
+
+Chapter 10 | 10.21 Python laboratory 1: symbolic comparative statics with SymPy | paragraph index 3238
+q_star = (a - c)/(2*b)
+dq_da = 1/(2*b)
+dq_dc = -1/(2*b)
+dq_db = -(a - c)/(2*b**2)
+second_order = -2*b
+PASS
+
+Chapter 10 | 10.22 Python laboratory 2: implicit comparative statics | paragraph index 3260
+F_x = -(a + k*x**2 + 2*k*x + k)/(x + 1)**2
+dx*/da = (x + 1)/(a + k*x**2 + 2*k*x + k)
+dx*/dc = -(x + 1)**2/(a + k*x**2 + 2*k*x + k)
+x* = 1.71221445044903
+Signs = 1 -1
+PASS
+
+Chapter 10 | 10.23 Python laboratory 3: thresholds and regime maps | paragraph index 3287
+theta_bar = sqrt(I)/sqrt(beta)
+0.0 Do not adopt
+0.5 Do not adopt
+1.0 Do not adopt
+1.5 Do not adopt
+2.0 Adopt
+2.5 Adopt
+3.0 Adopt
+3.5 Adopt
+4.0 Adopt
+PASS
+
+Chapter 10 | 10.24 Python laboratory 4: equilibrium-system verification | paragraph index 3306
+q1* = (a - c)/(2*b + d)
+q2* = (a - c)/(2*b + d)
+dq1/da = 1/(2*b + d)
+dq1/dc = -1/(2*b + d)
+dq1/dd = -(a - c)/(2*b + d)**2
+Jacobian determinant = (2*b - d)*(2*b + d)
+PASS
+
+Chapter 11 | 11.2 A reproducible computational workspace | paragraph index 3463
+SymPy: 1.14.0
+NumPy: 2.3.5
+PASS
+
+Chapter 11 | 11.3 SymPy symbols, assumptions, and exact arithmetic | paragraph index 3474
+-c*q + q*(a - b*q)
+PASS
+
+Chapter 11 | 11.3 SymPy symbols, assumptions, and exact arithmetic | paragraph index 3482
+1/3 0.3333333333333333
+1
+PASS
+
+Chapter 11 | 11.4 Constructing functions and translating the model | paragraph index 3488
+Profit = a*q - b*q**2 - c*q - k*x**2/2 + q*x
+PASS
+
+Chapter 11 | 11.5 Differentiation, first-order conditions, and curvature | paragraph index 3501
+Gradient:
+⎡a - 2⋅b⋅q - c + x⎤
+⎢                 ⎥
+⎣    -k⋅x + q     ⎦
+Hessian:
+⎡-2⋅b  1 ⎤
+⎢        ⎥
+⎣ 1    -k⎦
+[{q: (a*k - c*k)/(2*b*k - 1), x: (a - c)/(2*b*k - 1)}]
+PASS
+
+Chapter 11 | 11.5 Differentiation, first-order conditions, and curvature | paragraph index 3513
+H11 = -2*b
+det(H) = 2*b*k - 1
+PASS
+
+Chapter 11 | 11.6 Solving equations and systems | paragraph index 3519
+[0, -sqrt(theta), sqrt(theta)]
+0 -theta**2 4*theta
+-sqrt(theta) 0 -8*theta
+sqrt(theta) 0 -8*theta
+PASS
+
+Chapter 11 | 11.7 Substitution, simplification, factorization, and cancellation | paragraph index 3533
+q*(x) = (a - c + x)/(2*b)
+Reduced profit = -(-a**2 + 2*a*c - 2*a*x + 2*b*k*x**2 - c**2 + 2*c*x - x**2)/(4*b)
+PASS
+
+Chapter 11 | 11.8 Inequalities, piecewise models, and admissible regions | paragraph index 3544
+c < a
+Min(K, (a - c)/(2*b))
+PASS
+
+Chapter 11 | 11.9 Limits and boundary behavior | paragraph index 3575
+theta -> 0: 0
+theta -> infinity: 1
+PASS
+
+Chapter 11 | 11.10 From symbolic expressions to numerical functions | paragraph index 3582
+[0.25 0.75 1.25 1.75 2.25 2.75 3.25 3.75 4.25 4.75]
+PASS
+
+Chapter 11 | 11.11 NumPy arrays, vectorization, and parameter grids | paragraph index 3592
+(4, 3)
+[[90.         45.         30.        ]
+ [80.         40.         26.66666667]
+ [70.         35.         23.33333333]
+ [60.         30.         20.        ]]
+PASS
+
+Chapter 11 | 11.12 Numerical precision, tolerances, and assertions | paragraph index 3603
+0.30000000000000004
+PASS
+
+Chapter 11 | 11.13 SciPy root finding | paragraph index 3614
+Root = 1.712214450449213
+PASS
+
+Chapter 11 | 11.14 Unconstrained numerical optimization | paragraph index 3627
+q* = 39.99999999999999 profit* = 1600.0
+PASS
+
+Chapter 11 | 11.15 Constrained numerical optimization | paragraph index 3644
+Decision = [45.71439375 11.42861335]
+Profit = 1828.5714285607703
+Budget slack = 97.14253947982937
+PASS
+
+Chapter 11 | 11.16 Numerical equilibrium and reaction systems | paragraph index 3669
+[32. 32.]
+PASS
+
+Chapter 11 | 11.17 Numerical integration and expectations | paragraph index 3687
+42021.15546120446 8.86054537002634e-05
+PASS
+
+Chapter 11 | 11.18 Matplotlib for analytical reasoning | paragraph index 3725
+PASS
+
+Chapter 11 | 11.19 Reaction curves and equilibrium plots | paragraph index 3736
+PASS
+
+Chapter 11 | 11.20 Contours, surfaces, and feasible regions | paragraph index 3751
+PASS
+
+Chapter 11 | 11.21 Parameter sweeps and computational experiments | paragraph index 3768
+PASS
+
+Chapter 11 | 11.23 Reusable template 1: symbolic optimization audit | paragraph index 3804
+theta/k 0 theta**2/(2*k)
+1/k -theta/k**2
+PASS
+
+Chapter 11 | 11.24 Reusable template 2: numerical optimization audit | paragraph index 3830
+PASS
+
+Chapter 11 | 11.25 Reusable template 3: equilibrium audit | paragraph index 3855
+PASS
+
+Chapter 12 | 12.11 Generating SymPy code without changing the model | paragraph index 4139
+(a - c)/(2*b) 1/(2*b) -1/(2*b)
+PASS
+
+Chapter 12 | 12.23 Worked workflow: from research tension to verified result | paragraph index 4297
+theta/k
+PASS
+
+Chapter 13 | 13.6 Python laboratory 1: reproducible baseline and feasibility checks | paragraph index 4596
+{'x_star': 2.5806451612903225, 'adoption': 38.64724245577523, 'welfare': 60.64516129032257, 'second_derivative': -6.2}
+PASS
+
+Chapter 13 | 13.7 One-way sensitivity analysis | paragraph index 4600
+     k    x_star   adoption    welfare  second_derivative
+0  2.0  5.000000  52.500000  80.000000               -3.2
+1  2.1  4.848485  51.735537  78.787879               -3.3
+2  2.2  4.705882  51.003460  77.647059               -3.4
+3  2.3  4.571429  50.302041  76.571429               -3.5
+4  2.4  4.444444  49.629630  75.555556               -3.6
+PASS
+
+Chapter 13 | 13.8 Two-way and multi-parameter sensitivity analysis | paragraph index 4605
+PASS
+
+Chapter 13 | 13.10 Thresholds, reversals, and boundary behavior | paragraph index 4632
+Switch: 5.2999999999999945
+PASS
+
+Chapter 13 | 13.11 Robustness analysis: change the assumption, not merely the number | paragraph index 4661
+2.0 5.0 5.163473615271562 80.50940301208638
+5.0 2.5806451612903225 2.5806442493252244 60.64516129032001
+12.0 1.2121212121212122 1.2101563177136188 49.73655718384517
+PASS
+
+Chapter 13 | 13.12 Calibration: giving parameters an empirical anchor | paragraph index 4673
+[7.5 0.5] 1.2123303961606696e-18
+PASS
+
+Chapter 14 | 14.13 Python laboratory: modular verification architecture | paragraph index 4996
+subsidy [0.31027 0.     ] [0.19722 0.12    0.38676 0.      1.23014 0.61324]
+infrastructure [0.      0.06818] [0.16253 0.00465 0.12727 0.24773 1.08864 0.625  ]
+mixed [0.29137 0.07818] [0.20422 0.12    0.39088 0.      1.23632 0.60912]
+sensitivity 0.2 [0.30558 0.03878] 0.19895
+sensitivity 0.4 [0.29137 0.07818] 0.20422
+sensitivity 0.6 [0.26723 0.11885] 0.21335
+saturating [0.29365 0.07282] [0.20373 0.12    0.39059 0.      1.23588 0.60941]
+PASS
+Total 67

@@ -1,0 +1,2 @@
+Analytical Research Methods with Python and Generative AI | Amit Sachan and Swati
+Use Python 3.12 in a new environment. Run python -m pip install -r requirements.txt and then jupyter notebook. Open each chapter with a fresh kernel and run all cells in order. Some cells depend on previous definitions. The log records Python execution with a noninteractive plot backend. Jupyter itself was not tested. The five numerical and plotting packages are pinned to the tested versions.
